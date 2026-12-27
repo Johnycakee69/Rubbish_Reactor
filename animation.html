@@ -371,10 +371,10 @@
 
   <header class="topbar">
     <div class="brand">
-      <span class="badge">Shift Studio v1.2</span>
-      <span>Rubbish Reactor — Clear Animated Explainers (Shifts 1–6 &amp; All 4 Modes)</span>
+      <span class="badge">Shift Studio v1.3</span>
+      <span>Rubbish Reactor v1.3 — Modular Chamber &amp; Shift 3 Option B Explainers</span>
     </div>
-    <a href="index.html" class="nav-btn">← Back to v1.2 Concept</a>
+    <a href="index.html" class="nav-btn">← Back to v1.3 Concept</a>
   </header>
 
   <main class="stage-wrap">
@@ -382,8 +382,8 @@
     <div class="playlist-bar" id="playlistBar">
       <button class="mode-vid-btn active" data-vid="campaign">
         <div class="mv-top"><span class="dot-green">● Video 1 • Main Mode</span><span>Shifts 1–6</span></div>
-        <div class="mv-title">Main Campaign (6 Shifts + Upgrades)</div>
-        <div class="mv-sub">See It → Write It → Zoom In → 5 Yard Upgrades &amp; Shelf Trophies</div>
+        <div class="mv-title">Main Campaign (6 Shifts + Chamber v1→v6)</div>
+        <div class="mv-sub">Option B Live Belt → Chamber Modules v1–v6 → 5 Yard Upgrades &amp; Trophies</div>
       </button>
       <button class="mode-vid-btn" data-vid="crisis">
         <div class="mv-top"><span class="dot-red">● Video 2 • Survival</span><span>7 Scenes</span></div>
@@ -414,10 +414,10 @@
         </div>
 
         <div class="start-overlay" id="startOverlay">
-          <div class="start-title" id="overlayTitle">RUBBISH REACTOR v1.2 — 6 SHIFTS &amp; 4 MODES</div>
+          <div class="start-title" id="overlayTitle">RUBBISH REACTOR v1.3 — 6 SHIFTS &amp; 4 MODES</div>
           <div class="start-sub" id="overlaySub">
-            Unified <strong>Shift 1 → Shift 6</strong> terminology, crystal-clear on-screen visual callouts &amp; arrows,
-            bright <strong>Female Trailer Narrator</strong>, and exact word-by-word synced subtitles across all 4 Game Modes!
+            Features <strong>Modular Chamber Upgrades (v1 → v6)</strong>, <strong>Shift 3 Option B (Live Conveyor Interruptions)</strong>,
+            all 5 Yard Upgrades, bright <strong>Female Trailer Narrator</strong>, and exact word-by-word synced subtitles!
           </div>
           <div class="start-btns">
             <button class="big-play" id="btnBigPlay">▶ Play This Mode Video</button>
@@ -467,7 +467,7 @@
 
   <script>
     // =========================================================================
-    // RUBBISH REACTOR v1.2 — CLEAR SHIFT-BASED MOTION STUDIO
+    // RUBBISH REACTOR v1.3 — MODULAR CHAMBER & SHIFT 3 OPTION B STUDIO
     // 100% Unified "Shift 1–6" Naming + Visual Callouts + Focus Dimming
     // + Voice-Locked Word-by-Word Karaoke Subtitles + All 4 Game Modes
     // =========================================================================
@@ -480,20 +480,20 @@
       campaign: {
         id: "campaign",
         name: "Video 1: Main Campaign (Shifts 1–6)",
-        overlayTitle: "VIDEO 1: MAIN CAMPAIGN (6 SHIFTS + REWARDS)",
-        overlaySub: "Watch the Phnom Penh Yard visibly transform across 6 Shifts — unlocking all 5 Yard Safety Upgrades, the Days Safe board, Golden Shelf Trophies & all 4 Modes!",
+        overlayTitle: "VIDEO 1: MAIN CAMPAIGN v1.3 (6 SHIFTS + CHAMBER v1→v6)",
+        overlaySub: "Watch BOTH the Phnom Penh Yard AND your Modular Rubbish Reactor Chamber upgrade across 6 Shifts — including Shift 3 Option B Live Conveyor Interruptions & Golden Trophies!",
         beats: [
           {
-            shiftNum: 0, chap: "Intro", banner: "RUBBISH REACTOR v1.2", subBanner: "6 PLAYABLE SHIFTS • TRANSFORM THE PHNOM PENH YARD",
-            estDur: 5.0, scene: "c_intro",
-            text: "Welcome to Rubbish Reactor! Start in an unequipped yard and earn five major safety upgrades across six exciting VR shifts.",
-            speech: "Welcome to Rubbish Reactor! Start in an unequipped yard and earn five major safety upgrades across six exciting VR shifts."
+            shiftNum: 0, chap: "Intro", banner: "RUBBISH REACTOR v1.3", subBanner: "6 SHIFTS • UPGRADE THE YARD & MODULAR CHAMBER (v1→v6)",
+            estDur: 5.2, scene: "c_intro",
+            text: "Welcome to Rubbish Reactor! Across six shifts, you upgrade both a Phnom Penh sorting yard and your modular Rubbish Reactor Chamber from v1 to v6!",
+            speech: "Welcome to Rubbish Reactor! Across six shifts, you upgrade both a Phnom Penh sorting yard and your modular Rubbish Reactor Chamber from v-one to v-six!"
           },
           {
-            shiftNum: 1, chap: "Shift 1: See It", banner: "SHIFT 1: HIDDEN HEAT", subBanner: "SEE IT • PULL LEVER TO TEST DAMAGED BATTERY",
+            shiftNum: 1, chap: "Shift 1: v1", banner: "SHIFT 1: CHAMBER v1 CRUSH", subBanner: "SEE IT • PULL RED LEVER TO TEST DAMAGED BATTERY",
             estDur: 5.2, scene: "c_s1_chamber",
-            text: "Shift one: See It! Pull the red lever to crush a damaged lithium battery and watch it swell, smoke, and spark safely behind glass.",
-            speech: "Shift one: See It! Pull the red lever to crush a damaged lithium battery and watch it swell, smoke, and spark safely behind glass."
+            text: "Shift one installs Chamber v1! Pull the red crush lever on a damaged lithium battery and watch it swell, smoke, and spark safely behind glass.",
+            speech: "Shift one installs Chamber v-one! Pull the red crush lever on a damaged lithium battery and watch it swell, smoke, and spark safely behind glass."
           },
           {
             shiftNum: 1, chap: "S1 Reward #1", banner: "SHIFT 1: TRIAGE → UPGRADE #1!", subBanner: "REWARD: SUN SHADE CANOPY + 3 COLOR-CODED BINS (DAY 01)",
@@ -502,46 +502,46 @@
             speech: "Scan hidden seventy-four degree heat and bin it safely! Shift one reward unlocked: Sun Shade Canopy and three color-coded bins — Day one safe!"
           },
           {
-            shiftNum: 2, chap: "S2 Reward #2", banner: "SHIFT 2: SNIFFER → UPGRADE #2!", subBanner: "REWARD: ACID-PROOF TRAYS + SHADED GAS RACK (DAY 02)",
+            shiftNum: 2, chap: "S2 v2 + #2", banner: "SHIFT 2: CHAMBER v2 + SNIFFER!", subBanner: "REWARD: ACID-PROOF TRAYS + SHADED GAS RACK (DAY 02)",
             estDur: 6.2, scene: "c_s2_sniffer",
-            text: "Shift two unlocks the acoustic sniffer to catch acid leaks and hissing gas! Reward unlocked: Acid-Proof Trays and a Shaded Gas Rack — Day two safe!",
-            speech: "Shift two unlocks the acoustic sniffer to catch acid leaks and hissing gas! Reward unlocked: Acid-Proof Trays and a Shaded Gas Rack — Day two safe!"
+            text: "Shift two upgrades Chamber v2 with heat and metal tests plus the acoustic sniffer! Reward unlocked: Acid-Proof Trays and a Shaded Gas Rack — Day two safe!",
+            speech: "Shift two upgrades Chamber v-two with heat and metal tests plus the acoustic sniffer! Reward unlocked: Acid-Proof Trays and a Shaded Gas Rack — Day two safe!"
           },
           {
-            shiftNum: 3, chap: "Shift 3: Write It", banner: "SHIFT 3: BATTERY DECODER", subBanner: "WRITE IT • TURN DIALS TO BALANCE EQUATION",
-            estDur: 5.4, scene: "c_s3_console",
-            text: "Shift three: Write It! Slot glowing chemical tiles and turn the golden dials until the Balance Meter hits one hundred percent.",
-            speech: "Shift three: Write It! Slot glowing chemical tiles and turn the golden dials until the Balance Meter hits one hundred percent."
+            shiftNum: 3, chap: "S3 Option B!", banner: "SHIFT 3: BELT PAUSE → CHAMBER v3!", subBanner: "OPTION B • WATER MIST TEST → PROBE CAPTURES TILES → DIAL 1→2!",
+            estDur: 6.4, scene: "c_s3_console",
+            text: "Shift three starts live — then pauses on a smoking battery by a water bucket! Chamber v3 probes the mist, drops glowing tiles, and you twist dial one to two!",
+            speech: "Shift three starts live — then pauses on a smoking battery by a water bucket! Chamber v-three probes the mist, drops glowing tiles, and you twist dial one to two!"
           },
           {
-            shiftNum: 3, chap: "S3 Reward #3", banner: "SHIFT 3: RULE → UPGRADE #3!", subBanner: "REWARD: FIREPROOF SAND DRUM + SAFETY POSTERS (DAY 03)",
+            shiftNum: 3, chap: "S3 Payoff #3", banner: "SHIFT 3: NO WATER → DRY SAND!", subBanner: "WATER LOCKED OUT • REWARD: FIREPROOF DRUM + POSTERS (DAY 03)",
             estDur: 6.4, scene: "c_s3_rule",
-            text: "You unlock the golden rule: never throw water on lithium fumes! Shift three reward: the permanent Fireproof Sand Drum and hazard posters — Day three safe!",
-            speech: "You unlock the golden rule: never throw water on lithium fumes! Shift three reward: the permanent Fireproof Sand Drum and hazard posters — Day three safe!"
+            text: "Boom! Water locks out because it makes toxic HF gas, unlocking Dry Sand to save the battery live! Shift three reward: permanent Fireproof Drum and posters — Day three safe!",
+            speech: "Boom! Water locks out because it makes toxic H-F gas, unlocking Dry Sand to save the battery live! Shift three reward: permanent Fireproof Drum and posters — Day three safe!"
           },
           {
-            shiftNum: 4, chap: "S4 Reward #4", banner: "SHIFT 4: MONSOON → UPGRADE #4!", subBanner: "REWARD: ROOFED STORAGE BAY + STEEL FIREBREAKS (DAY 04)",
+            shiftNum: 4, chap: "S4 v4 + #4", banner: "SHIFT 4: CHAMBER v4 + MONSOON!", subBanner: "REWARD: ROOFED STORAGE BAY + STEEL FIREBREAKS (DAY 04)",
             estDur: 6.2, scene: "c_s4_monsoon",
-            text: "Shift four brings a sudden rainstorm! Rescue wet batteries dry to unlock Upgrade four: a Weatherproof Roof Bay and Steel Firebreak Dividers — Day four safe!",
-            speech: "Shift four brings a sudden rainstorm! Rescue wet batteries dry to unlock Upgrade four: a Weatherproof Roof Bay and Steel Firebreak Dividers — Day four safe!"
+            text: "Shift four adds the Chamber v4 Fire Triangle and hits with a monsoon storm! Rescue wet batteries dry to unlock Upgrade four: Roofed Bay and Steel Firebreaks!",
+            speech: "Shift four adds the Chamber v-four Fire Triangle and hits with a monsoon storm! Rescue wet batteries dry to unlock Upgrade four: Roofed Bay and Steel Firebreaks!"
           },
           {
-            shiftNum: 5, chap: "Shift 5: Zoom In", banner: "SHIFT 5: INSIDE THE REACTOR", subBanner: "ZOOM IN • LIVE GAMA MOLECULAR SIMULATION",
+            shiftNum: 5, chap: "Shift 5: v5", banner: "SHIFT 5: CHAMBER v5 GAMA LENS", subBanner: "ZOOM IN • LIVE GAMA MOLECULAR SIMULATION",
             estDur: 5.2, scene: "c_s5_lens",
-            text: "Shift five: Zoom In! Hold up the magnifying lens to step inside a live GAMA particle simulation of colliding lithium ions.",
-            speech: "Shift five: Zoom In! Hold up the magnifying lens to step inside a live GAMA particle simulation of colliding lithium ions."
+            text: "Shift five bolts the Quantum GAMA Lens onto Chamber v5! Hold it to the glass to step inside a live particle simulation of colliding lithium ions.",
+            speech: "Shift five bolts the Quantum GAMA Lens onto Chamber v-five! Hold it to the glass to step inside a live particle simulation of colliding lithium ions."
           },
           {
             shiftNum: 5, chap: "S5 Reward #5", banner: "SHIFT 5: INTERVENE → UPGRADE #5!", subBanner: "REWARD: DIGITAL GAMA THERMAL MONITOR (DAY 05)",
             estDur: 6.4, scene: "c_s5_break",
-            text: "Slow time, patch the separator, and push oxygen away from propane! Shift five reward: your live Digital GAMA Thermal Monitor — Day five safe!",
-            speech: "Slow time, patch the separator, and push oxygen away from propane! Shift five reward: your live Digital GAMA Thermal Monitor — Day five safe!"
+            text: "Slow time, patch the separator, and push oxygen away from propane! Shift five reward: your wireless Digital GAMA Thermal Monitor — Day five safe!",
+            speech: "Slow time, patch the separator, and push oxygen away from propane! Shift five reward: your wireless Digital GAMA Thermal Monitor — Day five safe!"
           },
           {
-            shiftNum: 6, chap: "Shift 6: 38°C", banner: "SHIFT 6: 38°C HEATWAVE!", subBanner: "FINALE • LIVE GAMA HEAT SPREADING TO LPG",
+            shiftNum: 6, chap: "Shift 6: v6", banner: "SHIFT 6: 38°C HEATWAVE!", subBanner: "CHAMBER v6 YARD LINK • LIVE GAMA HEAT SPREADING TO LPG",
             estDur: 5.4, scene: "c_s6_crisis",
-            text: "Shift six finale! In thirty-eight degree dry-season heat, live GAMA thermal waves spread across a packed rack toward gas canisters!",
-            speech: "Shift six finale! In thirty-eight degree dry-season heat, live GAMA thermal waves spread across a packed rack toward gas canisters!"
+            text: "Shift six finale! Chamber v6 streams live thirty-eight degree dry-season heat waves across the packed yard rack straight toward gas canisters!",
+            speech: "Shift six finale! Chamber v-six streams live thirty-eight degree dry-season heat waves across the packed yard rack straight toward gas canisters!"
           },
           {
             shiftNum: 6, chap: "S6 Epilogue", banner: "SHIFT 6: SAFE YARD CERTIFIED!", subBanner: "REWARD: COLLECTION TRUCK + GOLDEN SHELF TROPHIES!",
@@ -1549,47 +1549,90 @@
         drawVRHand(295, 565, -1, 0.35, false);
         drawVRHand(955, 565, 1, -0.25, false);
         drawUpgradeRewardToast(p, 0.62, "SHIFT 2 UPGRADE UNLOCKED!", "Acid-Proof Trays + Shaded Gas Rack", "DAY 02");
-      } else if (sc === "c_s3_console" || sc === "c_s3_rule") {
-        const up3 = sc === "c_s3_rule" && p >= 0.58 ? 3 : 2;
-        drawCelShadedYard(t, { mood: "bright", tempText: "35°C", upgradeLvl: up3 });
-        drawFocusDim(0.38);
-        const bal = sc === "c_s3_rule" ? 1 : seg(p, 0.25, 0.72);
-        roundRect(235, 360, 810, 215, 16, "#162131", "#38bdf8", 3.5);
-        const tiles = sc === "c_s3_rule" ? ["PF₅", "+", "H₂O", "→", "POF₃", "+", "2 HF"] : ["LiPF₆", "→", "LiF", "+", "PF₅"];
-        const startX = sc === "c_s3_rule" ? 268 : 318, stepW = sc === "c_s3_rule" ? 104 : 128;
+      } else if (sc === "c_s3_console") {
+        // SHIFT 3 OPTION B — LIVE CONVEYOR PAUSES ON WATER TRAP -> CHAMBER v3 PROBE & DIAL 1 -> 2!
+        drawCelShadedYard(t, { mood: "bright", tempText: "35°C", upgradeLvl: 2 });
+        drawFocusDim(0.42);
+        const bal = seg(p, 0.35, 0.85);
+        // Left: Paused Conveyor + Smoking Li-Ion + Water Bucket Trap
+        roundRect(44, 210, 326, 336, 14, "rgba(15, 23, 38, 0.96)", "#fde047", 3.5);
+        roundRect(62, 226, 290, 38, 8, "#7f1d1d", "#fb7185", 2);
+        ctx.fillStyle = "#fde047"; ctx.font = "900 13px sans-serif"; ctx.fillText("⏸ BELT PAUSED — WATER TRAP!", 96, 250);
+        // Smoking Li-Ion + Water Bucket side-by-side
+        drawBattery(138, 340, 1);
+        for (let i = 0; i < 4; i++) {
+          ctx.fillStyle = `rgba(254,240,138,${0.48 - i * 0.08})`;
+          ctx.beginPath(); ctx.arc(138 + Math.sin(t * 4 + i) * 14, 305 - i * 16, 16, 0, Math.PI * 2); ctx.fill();
+        }
+        roundRect(228, 298, 92, 82, 8, "#0284c7", "#7dd3fc", 3);
+        ctx.fillStyle = "#fff"; ctx.font = "900 13px sans-serif"; ctx.textAlign = "center";
+        ctx.fillText("WATER", 274, 330); ctx.fillText("BUCKET?", 274, 349);
+        ctx.fillStyle = "#fde047"; ctx.font = "800 11px Consolas, monospace"; ctx.fillText("(H₂O)", 274, 368);
+        ctx.textAlign = "left";
+        roundRect(64, 404, 286, 122, 10, "#172554", "#38bdf8", 2);
+        ctx.fillStyle = "#38bdf8"; ctx.font = "900 12px sans-serif"; ctx.fillText("CHAMBER v3: WATER MIST + PROBE", 80, 430);
+        ctx.fillStyle = "#e2e8f0"; ctx.font = "700 12px sans-serif";
+        ctx.fillText("1. Spray mist behind glass -> Toxic cloud!", 80, 458);
+        ctx.fillText("2. Probe auto-captures 4 glowing tiles!", 80, 482);
+        ctx.fillText("3. Twist Golden Dial 1 -> 2 to unlock!", 80, 506);
+
+        // Right: Bolted Equation Console + Auto-Captured Tiles + Golden Dial 1 -> 2!
+        roundRect(398, 210, 842, 336, 16, "rgba(18, 29, 46, 0.97)", "#38bdf8", 3.5);
+        // Probe Beam linking Left Chamber -> Console
+        ctx.strokeStyle = "#22d3ee"; ctx.lineWidth = 6;
+        ctx.beginPath(); ctx.moveTo(370, 340); ctx.lineTo(415, 340); ctx.stroke();
+
+        // Balance Meter Header inside Console
+        roundRect(424, 228, 790, 56, 10, bal > 0.85 ? "rgba(6, 78, 59, 0.95)" : "rgba(120, 53, 15, 0.92)", bal > 0.85 ? "#34d399" : "#f59e0b", 2.5);
+        ctx.fillStyle = bal > 0.85 ? "#34d399" : "#fde047"; ctx.font = "900 16px sans-serif";
+        ctx.fillText(bal > 0.85 ? "✓ ATOM BALANCE METER: 100% GREEN! (TOXIC 2 HF IDENTIFIED!)" : `BALANCE METER: ${Math.round(70 + bal * 30)}% — TWIST GOLDEN DIAL (1 → 2)!`, 446, 262);
+
+        const tiles = ["PF₅", "+", "H₂O", "→", "POF₃", "+", bal > 0.65 ? "2" : "1", "HF"];
+        const xs = [424, 526, 586, 688, 756, 868, 928, 1018];
+        const ws = [92, 50, 92, 58, 102, 50, 80, 104];
         tiles.forEach((tk, i) => {
           const isOp = tk === "+" || tk === "→";
-          roundRect(startX + i * stepW, 386, isOp ? 54 : 94, 62, 10, isOp ? "#334155" : "#0891b2", "#0f172a", 3);
-          ctx.fillStyle = "#fff"; ctx.font = "900 22px Consolas, monospace"; ctx.textAlign = "center";
-          ctx.fillText(tk, startX + i * stepW + (isOp ? 27 : 47), 426);
-          ctx.textAlign = "left";
+          const isDialNum = i === 6;
+          roundRect(xs[i], 304, ws[i], 68, 10, isDialNum ? "#f59e0b" : isOp ? "#334155" : i === 7 ? "#dc2626" : "#0891b2", "#ffffff", 2.5);
+          ctx.fillStyle = isDialNum ? "#0f172a" : "#fff"; ctx.font = "900 22px Consolas, monospace"; ctx.textAlign = "center";
+          ctx.fillText(tk, xs[i] + ws[i] / 2, 347); ctx.textAlign = "left";
         });
-        [435, 640, 845].forEach((dx, i) => {
-          ctx.save(); ctx.translate(dx, 512); ctx.rotate(bal * 2.4 + i);
-          ctx.fillStyle = "#d97706"; ctx.beginPath(); ctx.arc(0, 0, 36, 0, Math.PI * 2); ctx.fill();
+        [540, 760, 968].forEach((dx, i) => {
+          ctx.save(); ctx.translate(dx, 456); ctx.rotate(i === 2 ? bal * 2.6 : 0.4);
+          ctx.fillStyle = i === 2 ? "#f59e0b" : "#b45309"; ctx.beginPath(); ctx.arc(0, 0, 38, 0, Math.PI * 2); ctx.fill();
           ctx.strokeStyle = "#fde047"; ctx.lineWidth = 4; ctx.stroke();
-          ctx.strokeStyle = "#0f172a"; ctx.lineWidth = 4; ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(0, -30); ctx.stroke();
+          ctx.strokeStyle = "#0f172a"; ctx.lineWidth = 4; ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(0, -32); ctx.stroke();
           ctx.restore();
         });
-        // Balance Meter Screen
-        roundRect(755, 190, 260, 152, 12, "rgba(6, 78, 59, 0.94)", "#34d399", 3.5);
-        ctx.fillStyle = "#a7f3d0"; ctx.font = "900 15px sans-serif"; ctx.fillText(`BALANCE METER: ${Math.round(bal * 100)}%`, 784, 218);
-        for (let i = 0; i < 8; i++) {
-          const h = (22 + Math.sin(i * 0.8) * 26) * bal + 12;
-          ctx.fillStyle = bal > 0.85 ? "#34d399" : "#fbbf24";
-          ctx.fillRect(784 + i * 26, 322 - h, 17, h);
-        }
-        if (sc === "c_s3_console") {
-          drawCallout(235, 195, 435, 476, "① TURN GOLDEN DIALS", "Adjust coefficients until balanced", "#fde047");
+        drawVRHand(1025, 505 - Math.sin(t * 7) * 6, 1, -0.25, false);
+        drawVRHand(430, 515, -1, 0.2, false);
+      } else if (sc === "c_s3_rule") {
+        // SHIFT 3 OPTION B INSTANT PAYOFF — WATER LOCKED OUT -> DRY SAND DRUM SAVES ITEM 2 LIVE + UPGRADE #3!
+        const up3 = p >= 0.56 ? 3 : 2;
+        drawCelShadedYard(t, { mood: "bright", tempText: "35°C", workerClap: up3 === 3, upgradeLvl: up3 });
+        // Water Bucket now RED LOCKED!
+        roundRect(270, 412, 118, 96, 10, "#334155", "#fb7185", 4);
+        ctx.textAlign = "center";
+        ctx.fillStyle = "#fb7185"; ctx.font = "900 17px sans-serif"; ctx.fillText("✕ LOCKED", 329, 454);
+        ctx.fillStyle = "#fecdd3"; ctx.font = "800 13px sans-serif"; ctx.fillText("NO WATER!", 329, 480);
+        ctx.textAlign = "left";
+
+        // FIREPROOF Dry Sand Drum glowing unlocked center-right!
+        drawFireproofDrum(685, 456, seg(p, 0.35, 0.95), t);
+        const dropP = seg(p, 0.08, 0.52);
+        if (dropP < 0.98) {
+          const bx = lerp(430, 685, dropP), by = lerp(340, 398, dropP) - Math.sin(dropP * Math.PI) * 65;
+          drawBattery(bx, by, 1 - dropP * 0.6);
+          ctx.strokeStyle = "#cbd5e1"; ctx.lineWidth = 6;
+          ctx.beginPath(); ctx.moveTo(bx + 130, by + 84); ctx.lineTo(bx + 20, by - 4); ctx.stroke();
+          ctx.beginPath(); ctx.moveTo(bx + 130, by + 98); ctx.lineTo(bx + 20, by + 10); ctx.stroke();
+          drawVRHand(bx + 150, by + 102, 1, -0.42, true);
         } else {
-          roundRect(235, 195, 490, 118, 14, "rgba(127, 29, 29, 0.96)", "#fb7185", 3.5);
-          ctx.fillStyle = "#fde047"; ctx.font = "900 19px sans-serif"; ctx.fillText("⚠ SAFETY RULE UNLOCKED!", 278, 234);
-          ctx.fillStyle = "#fff"; ctx.font = "900 17px sans-serif"; ctx.fillText("NEVER THROW WATER ON LI-ION FUMES!", 278, 266);
-          ctx.fillStyle = "#fecdd3"; ctx.font = "700 13px sans-serif"; ctx.fillText("Water + PF₅ creates toxic HF gas — use Dry Sand!", 278, 292);
-          drawUpgradeRewardToast(p, 0.58, "SHIFT 3 UPGRADE UNLOCKED!", "Permanent FIREPROOF Drum + Posters", "DAY 03");
+          drawVRHand(865, 550, 1, -0.3, true);
         }
-        drawVRHand(395, 560 - Math.sin(t * 6) * 6, -1, 0.15, false);
-        drawVRHand(875, 560 + Math.sin(t * 6) * 6, 1, -0.15, false);
+        drawCallout(68, 222, 328, 410, "WATER BUCKET LOCKED!", "PF₅ + H₂O → 2 HF (Toxic Acid!)", "#fb7185");
+        drawCallout(446, 212, 685, 395, "INSTANT DRY SAND PAYOFF!", "HISS! Smoking cell smothered live!", "#34d399");
+        drawUpgradeRewardToast(p, 0.56, "SHIFT 3 UPGRADE UNLOCKED!", "Permanent FIREPROOF Drum + Posters", "DAY 03");
       } else if (sc === "c_s4_monsoon") {
         const up4 = p >= 0.62 ? 4 : 3;
         drawCelShadedYard(t, { mood: "rain", tempText: "27°C", workerClap: up4 === 4, upgradeLvl: up4 });
